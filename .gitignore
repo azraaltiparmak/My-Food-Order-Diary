@@ -1,3 +1,6 @@
+# My phone photos - never upload
+gallery/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
