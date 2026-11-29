@@ -1,0 +1,144 @@
+order_id,date,time,restaurant,food_type,total_tl,status
+1,2025-01-01,19:23,Pizza Bulls,pizza,294.9,delivered
+2,2025-02-04,21:11,Komagene Etsiz Çiğ Köfte,doner_kofte,185.0,delivered
+3,2025-02-19,20:47,Papa John's,pizza,440.17,delivered
+4,2025-02-23,20:28,Komagene Etsiz Çiğ Köfte,doner_kofte,303.0,delivered
+5,2025-03-02,19:44,Pizza Bulls,pizza,329.9,delivered
+6,2025-03-08,17:54,Şef Izgara & Döner,doner_kofte,190.0,delivered
+7,2025-04-14,02:21,Pizza Lazza,pizza,300.0,delivered
+8,2025-04-22,19:28,Maydonoz Döner,doner_kofte,200.0,delivered
+9,2025-04-26,19:52,Komagene Etsiz Çiğ Köfte,doner_kofte,165.0,delivered
+10,2025-04-28,19:28,Maydonoz Döner,doner_kofte,280.0,delivered
+11,2025-05-15,19:09,Maydonoz Döner,doner_kofte,220.0,delivered
+12,2025-05-23,19:47,Maydonoz Döner,doner_kofte,270.0,delivered
+13,2025-05-28,19:38,Komagene Etsiz Çiğ Köfte,doner_kofte,302.5,delivered
+14,2025-05-29,17:29,Maydonoz Döner,doner_kofte,244.99,delivered
+15,2025-06-03,17:20,Pizza Bulls,pizza,339.9,delivered
+16,2025-06-11,19:07,Subway,sandwich,340.0,delivered
+17,2025-06-12,20:09,Maydonoz Döner,doner_kofte,240.0,delivered
+18,2025-06-18,15:30,Starbucks,coffee,268.98,delivered
+19,2025-09-11,15:17,Coffy,coffee,155.99,delivered
+20,2025-09-19,15:44,Arabica Coffee House,coffee,245.98,delivered
+21,2025-09-26,16:49,Arabica Coffee House,coffee,330.98,delivered
+22,2025-10-06,18:04,Maydonoz Döner,doner_kofte,219.98,delivered
+23,2025-10-10,18:43,Burger King,burger_chicken,275.99,delivered
+24,2025-10-13,17:58,Subway,sandwich,280.99,delivered
+25,2025-10-16,19:32,Papa John's,pizza,375.96,delivered
+26,2025-10-17,20:58,Packet Burger,burger_chicken,245.99,delivered
+27,2025-10-21,20:30,Maydonoz Döner,doner_kofte,181.81,delivered
+28,2025-10-29,18:07,Komagene Etsiz Çiğ Köfte,doner_kofte,175.99,delivered
+29,2025-11-02,21:28,Maydonoz Döner,doner_kofte,209.99,delivered
+30,2025-11-06,19:48,Maydonoz Döner,doner_kofte,209.99,delivered
+31,2025-11-07,19:05,Pilavcı İbo,home_food,155.99,delivered
+32,2025-11-07,21:50,Starbucks,coffee,254.98,delivered
+33,2025-11-08,23:47,Pizza Bulls,pizza,375.89,delivered
+34,2025-11-10,21:34,Popeyes,burger_chicken,261.99,delivered
+35,2025-11-15,00:52,Maydonoz Döner,doner_kofte,224.98,cancelled
+36,2025-11-15,01:01,Little Caesars,pizza,300.99,delivered
+37,2025-11-15,21:40,Maydonoz Döner,doner_kofte,214.9,delivered
+38,2025-11-17,20:05,Subway,sandwich,345.99,delivered
+39,2025-11-23,23:12,Maydonoz Döner,doner_kofte,236.98,delivered
+40,2025-11-25,18:09,Komagene Etsiz Çiğ Köfte,doner_kofte,385.99,delivered
+41,2025-12-10,19:43,Subway,sandwich,380.99,delivered
+42,2025-12-11,17:39,Pilavcı İbo,home_food,225.99,delivered
+43,2025-12-13,22:17,Pilavcı İbo,home_food,234.99,delivered
+44,2025-12-15,20:08,Adile Sultan Ev Yemekleri,home_food,328.0,delivered
+45,2025-12-18,00:45,Pizza Bulls,pizza,513.7,delivered
+46,2025-12-18,19:26,Maydonoz Döner,doner_kofte,210.11,delivered
+47,2025-12-19,21:23,Popeyes,burger_chicken,340.0,delivered
+48,2025-12-23,00:59,Pizza Bulls,pizza,219.9,delivered
+49,2025-12-28,20:25,Maydonoz Döner,doner_kofte,218.0,delivered
+50,2026-01-04,20:44,Packet Burger,burger_chicken,431.99,delivered
+51,2026-01-05,21:43,Maydonoz Döner,doner_kofte,204.0,delivered
+52,2026-01-08,23:08,Komagene Etsiz Çiğ Köfte,doner_kofte,153.0,delivered
+53,2026-01-11,23:46,Domino's Pizza,pizza,290.0,delivered
+54,2026-01-12,19:12,Subway,sandwich,395.0,delivered
+55,2026-01-13,20:20,Packet Burger,burger_chicken,439.99,delivered
+56,2026-02-18,20:35,Maydonoz Döner,doner_kofte,202.0,delivered
+57,2026-02-23,19:37,Beeves Burger,burger_chicken,443.2,delivered
+58,2026-02-24,20:19,Pizza Bulls,pizza,373.8,delivered
+59,2026-02-26,19:27,Subway,sandwich,290.0,delivered
+60,2026-02-27,22:51,Maydonoz Döner,doner_kofte,274.99,delivered
+61,2026-03-05,23:02,Komagene Etsiz Çiğ Köfte,doner_kofte,188.0,delivered
+62,2026-03-06,19:36,Beeves Burger,burger_chicken,358.8,delivered
+63,2026-03-08,18:41,Pizza Bulls,pizza,439.9,delivered
+64,2026-03-11,20:11,Beeves Burger,burger_chicken,397.2,delivered
+65,2026-03-12,00:00,Naes Chocolate,dessert,269.99,delivered
+66,2026-03-13,19:37,Maydonoz Döner,doner_kofte,305.0,delivered
+67,2026-03-14,22:25,Waffle Dünyam,dessert,365.99,delivered
+68,2026-03-18,20:07,Burger Yiyelim,burger_chicken,544.99,delivered
+69,2026-03-25,21:52,Burger Yiyelim,burger_chicken,510.99,delivered
+70,2026-03-28,20:05,Popeyes,burger_chicken,360.0,delivered
+71,2026-03-29,19:53,Pizza Bulls,pizza,499.9,delivered
+72,2026-03-31,20:37,Subway,sandwich,325.0,delivered
+73,2026-04-04,18:42,Maydonoz Döner,doner_kofte,334.99,delivered
+74,2026-04-06,17:55,McDonald's,burger_chicken,414.99,delivered
+75,2026-04-07,00:07,Pizza Bulls,pizza,329.9,delivered
+76,2026-04-10,19:28,Burger Yiyelim,burger_chicken,544.99,delivered
+77,2026-04-16,18:52,Komagene Etsiz Çiğ Köfte,doner_kofte,268.0,delivered
+78,2026-04-22,19:22,McDonald's,burger_chicken,318.24,delivered
+79,2026-04-23,19:58,Pizza Bulls,pizza,449.9,delivered
+80,2026-04-29,19:03,Burger Yiyelim,burger_chicken,471.99,delivered
+81,2026-04-30,17:18,Maydonoz Döner,doner_kofte,219.99,delivered
+82,2026-05-01,19:46,Starbucks,coffee,313.99,delivered
+83,2026-05-03,18:45,Pizza Bulls,pizza,529.9,delivered
+84,2026-05-04,22:31,Subway,sandwich,315.0,delivered
+85,2026-05-09,19:11,Burger Yiyelim,burger_chicken,565.99,delivered
+86,2026-05-11,18:23,Subway,sandwich,360.0,delivered
+87,2026-05-13,19:27,Maydonoz Döner,doner_kofte,399.99,delivered
+88,2026-05-18,20:00,Pizza Bulls,pizza,449.9,delivered
+89,2026-05-22,19:33,Burger Yiyelim,burger_chicken,551.99,delivered
+90,2026-05-28,20:27,Maydonoz Döner,doner_kofte,416.99,delivered
+91,2026-06-01,19:48,Subway,sandwich,445.0,delivered
+92,2026-06-02,20:15,Burger Yiyelim,burger_chicken,571.99,delivered
+93,2026-06-08,18:54,Subway,sandwich,445.0,delivered
+94,2026-06-09,01:55,Pizza Bulls,pizza,159.9,delivered
+95,2026-06-10,20:02,Subway,sandwich,445.0,delivered
+96,2026-06-12,00:48,Pizza Bulls,pizza,359.9,delivered
+97,2026-07-07,19:32,Maydonoz Döner,doner_kofte,319.99,delivered
+98,2026-07-09,19:46,Burger Yiyelim,burger_chicken,1099.49,delivered
+99,2026-07-12,20:53,Pizza Bulls,pizza,529.9,delivered
+100,2026-07-15,21:34,McDonald's,burger_chicken,467.24,delivered
+101,2026-07-16,21:20,Komagene Etsiz Çiğ Köfte,doner_kofte,340.0,delivered
+102,2026-07-17,16:23,Subway,sandwich,330.0,delivered
+103,2026-07-17,21:36,Smash Up Burger,burger_chicken,362.99,delivered
+104,2026-07-19,19:38,Maydonoz Döner,doner_kofte,414.99,delivered
+105,2026-07-19,21:31,Starbucks,coffee,273.99,delivered
+106,2026-07-20,18:38,Subway,sandwich,460.0,delivered
+107,2026-07-23,20:38,Pizza Bulls,pizza,449.9,delivered
+108,2026-07-24,20:23,McDonald's,burger_chicken,434.99,delivered
+109,2026-07-26,19:06,Köfteci Yusuf,doner_kofte,554.99,delivered
+110,2026-07-27,18:38,Subway,sandwich,350.0,cancelled
+111,2026-07-27,18:44,Popeyes,burger_chicken,355.0,delivered
+112,2026-07-30,16:51,Subway,sandwich,325.0,delivered
+113,2026-07-31,19:23,Pizza Bulls,pizza,489.9,delivered
+114,2026-07-31,20:31,Starbucks,coffee,273.99,delivered
+115,2026-08-01,18:31,Starbucks,coffee,303.99,delivered
+116,2026-08-04,17:15,Maydonoz Döner,doner_kofte,336.99,delivered
+117,2026-08-05,21:14,Komagene Etsiz Çiğ Köfte,doner_kofte,279.99,delivered
+118,2026-08-08,18:56,Köfteci Yusuf,doner_kofte,406.99,delivered
+119,2026-08-10,16:21,Subway,sandwich,450.0,delivered
+120,2026-08-16,20:18,Pizza Bulls,pizza,449.9,delivered
+121,2026-08-17,18:47,Maydonoz Döner,doner_kofte,384.99,delivered
+122,2026-08-21,18:10,Pizza Bulls,pizza,569.9,delivered
+123,2026-08-21,20:25,McDonald's McCafé,coffee,269.99,delivered
+124,2026-08-22,11:24,McDonald's McCafé,coffee,394.99,delivered
+125,2026-08-22,20:42,McDonald's McCafé,coffee,249.99,delivered
+126,2026-08-23,21:15,McDonald's,burger_chicken,471.99,delivered
+127,2026-08-24,10:58,McDonald's McCafé,coffee,394.99,delivered
+128,2026-08-24,20:36,Maydonoz Döner,doner_kofte,556.99,delivered
+129,2026-09-28,20:30,Komagene Etsiz Çiğ Köfte,doner_kofte,224.99,delivered
+130,2026-10-01,20:00,Pizza Bulls,pizza,404.9,delivered
+131,2026-10-02,17:49,Beeves Burger,burger_chicken,571.2,delivered
+132,2026-10-04,17:58,Maydonoz Döner,doner_kofte,379.99,delivered
+133,2026-10-09,18:17,Pilavcı İbo,home_food,265.99,delivered
+134,2026-10-10,17:38,Subway,sandwich,485.0,delivered
+135,2026-10-12,17:47,Komagene Etsiz Çiğ Köfte,doner_kofte,204.99,delivered
+136,2026-10-15,18:12,Subway,sandwich,485.0,delivered
+137,2026-10-20,22:06,Subway,sandwich,350.0,delivered
+138,2026-10-22,17:25,McDonald's,burger_chicken,584.99,delivered
+139,2026-10-26,17:46,Subway,sandwich,475.0,delivered
+140,2026-11-04,19:10,Pizza Bulls,pizza,440.0,delivered
+141,2026-11-11,01:29,Subway,sandwich,425.0,delivered
+142,2026-11-15,18:37,Maydonoz Döner,doner_kofte,257.99,delivered
+143,2026-11-23,20:34,Subway,sandwich,410.0,delivered
